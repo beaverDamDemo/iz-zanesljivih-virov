@@ -30,6 +30,8 @@ Besedilo članka.
 
 Datum mora biti v obliki `YYYY-MM-DD` in v narekovajih. Članki so na naslovnici razvrščeni od najnovejšega; najnovejši je izpostavljen. Po spremembi datoteko shranite v repozitorij in znova objavite stran. Markdown je del izvorne kode in naj prihaja le od zaupanja vrednih urednikov.
 
+Slike lahko dodate v `public/images` in jih v članku vključite z relativno povezavo, na primer `![Opis slike](./images/slika.png)`. Tako se pravilno prikažejo tudi na GitHub Pages.
+
 ## GitHub Pages
 
 V repozitoriju pod **Settings → Pages → Build and deployment** izberite **GitHub Actions**. Priloženi postopek po spremembah na veji `main` zgradi in objavi stran. Če je privzeta veja drugačna, ustrezno spremenite `.github/workflows/deploy.yml`. Usmerjanje uporablja URL-je z `#`, da delujejo tudi neposredne povezave in osveževanje strani na GitHub Pages.

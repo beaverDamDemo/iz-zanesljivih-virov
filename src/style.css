@@ -95,6 +95,7 @@ h1, h2, h3, p { margin-top: 0; }
 .article-byline { border-top: 1px solid #d5d4cb; border-bottom: 1px solid #d5d4cb; padding: 20px 0; margin: 30px 0 40px; }
 .article-body { font-family: Georgia, serif; font-size: 18px; line-height: 1.85; }
 .article-body p { margin-bottom: 24px; }
+.article-body img { display: block; max-width: 100%; height: auto; }
 .article-body h2 { font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.2; margin: 40px 0 18px; }
 .article-end { color: #b44b3c; margin: 35px 0; }
 .about-page .article-body { border-top: 1px solid #d5d4cb; margin-top: 35px; padding-top: 35px; }
